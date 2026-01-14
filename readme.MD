@@ -12,3 +12,4 @@ This module creates EC2 Instance
 ### Outputs
 * public-ip - public ip of the instance created
 * private_ip - private IP of the instance created
+* instance_id - Ibnstance ID created
